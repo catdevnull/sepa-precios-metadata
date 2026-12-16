@@ -7305,5 +7305,14 @@
       "link": "https://f004.backblazeb2.com/file/precios-justos-datasets/9dc06241-cc83-44f4-8e25-c9b1636b8bc8-revID-aa70215f-80ef-4498-b3b0-d688dfafadbd-sepa_martes.zip-repackaged.tar.zst",
       "firstSeenAt": "2026-12-15T17:20:37.924Z"
     }
+  ],
+  "2026-12-16": [
+    {
+      "id": "1e92cd42-4f94-4071-a165-62c4cb2ce23c-revID-438e7f6f-cbc4-4223-90f6-55cdc5c35a5a",
+      "warnings": "",
+      "name": "1e92cd42-4f94-4071-a165-62c4cb2ce23c-revID-438e7f6f-cbc4-4223-90f6-55cdc5c35a5a-sepa_miercoles.zip-repackaged.tar.zst",
+      "link": "https://f004.backblazeb2.com/file/precios-justos-datasets/1e92cd42-4f94-4071-a165-62c4cb2ce23c-revID-438e7f6f-cbc4-4223-90f6-55cdc5c35a5a-sepa_miercoles.zip-repackaged.tar.zst",
+      "firstSeenAt": "2026-12-16T16:37:45.184Z"
+    }
   ]
 }
