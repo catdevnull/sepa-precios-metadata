@@ -1694,3 +1694,5 @@ esto esta automáticamente generado por sepa-index-gen dentro de preciazo.
   * b3c3da5d-213d-41e7-8d74-f23fda0a3c30-revID-6fc3e184-b529-4ce4-90cc-10fa24e7c72c  [✅ descargar](https://f004.backblazeb2.com/file/precios-justos-datasets/b3c3da5d-213d-41e7-8d74-f23fda0a3c30-revID-6fc3e184-b529-4ce4-90cc-10fa24e7c72c-sepa_sabado.zip-repackaged.tar.zst) (primera vez visto: 19/12/2026, 01:36 p. m.)
 * domingo, 20/12/2026:
   * f8e75128-515a-436e-bf8d-5c63a62f2005-revID-33b6dcc9-feda-4675-a373-909efc7fe7c6  [✅ descargar](https://f004.backblazeb2.com/file/precios-justos-datasets/f8e75128-515a-436e-bf8d-5c63a62f2005-revID-33b6dcc9-feda-4675-a373-909efc7fe7c6-sepa_domingo.zip-repackaged.tar.zst) (primera vez visto: 20/12/2026, 03:00 p. m.)
+* lunes, 21/12/2026:
+  * 0a9069a9-06e8-4f98-874d-da5578693290-revID-e4eed2f5-37c6-4c8b-9174-bc631ef3336a  [✅ descargar](https://f004.backblazeb2.com/file/precios-justos-datasets/0a9069a9-06e8-4f98-874d-da5578693290-revID-e4eed2f5-37c6-4c8b-9174-bc631ef3336a-sepa_lunes.zip-repackaged.tar.zst) (primera vez visto: 21/12/2026, 02:16 p. m.)
