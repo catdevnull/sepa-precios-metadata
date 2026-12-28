@@ -1700,3 +1700,11 @@ esto esta automáticamente generado por sepa-index-gen dentro de preciazo.
   * 9dc06241-cc83-44f4-8e25-c9b1636b8bc8-revID-68913db0-0f92-404c-8d81-4872596b8772  [✅ descargar](https://f004.backblazeb2.com/file/precios-justos-datasets/9dc06241-cc83-44f4-8e25-c9b1636b8bc8-revID-68913db0-0f92-404c-8d81-4872596b8772-sepa_martes.zip-repackaged.tar.zst) (primera vez visto: 22/12/2026, 01:32 p. m.)
 * miércoles, 23/12/2026:
   * 1e92cd42-4f94-4071-a165-62c4cb2ce23c-revID-fcccad96-f154-4c07-98d4-60f27e3c6340  [✅ descargar](https://f004.backblazeb2.com/file/precios-justos-datasets/1e92cd42-4f94-4071-a165-62c4cb2ce23c-revID-fcccad96-f154-4c07-98d4-60f27e3c6340-sepa_miercoles.zip-repackaged.tar.zst) (primera vez visto: 23/12/2026, 02:56 p. m.)
+* jueves, 24/12/2026:
+  * d076720f-a7f0-4af8-b1d6-1b99d5a90c14-revID-b6afab56-ace5-4787-b24a-e6e55b807a18  [✅ descargar](https://f004.backblazeb2.com/file/precios-justos-datasets/d076720f-a7f0-4af8-b1d6-1b99d5a90c14-revID-b6afab56-ace5-4787-b24a-e6e55b807a18-sepa_jueves.zip-repackaged.tar.zst) (primera vez visto: 28/12/2026, 07:46 a. m.)
+* viernes, 25/12/2026:
+  * 91bc072a-4726-44a1-85ec-4a8467aad27e-revID-2771332a-fa75-4365-b99e-3e75499ca39b  [✅ descargar](https://f004.backblazeb2.com/file/precios-justos-datasets/91bc072a-4726-44a1-85ec-4a8467aad27e-revID-2771332a-fa75-4365-b99e-3e75499ca39b-sepa_viernes.zip-repackaged.tar.zst) (primera vez visto: 28/12/2026, 07:46 a. m.)
+* sábado, 26/12/2026:
+  * b3c3da5d-213d-41e7-8d74-f23fda0a3c30-revID-cce87978-1806-42d6-a1f7-6ce521a893c7  [✅ descargar](https://f004.backblazeb2.com/file/precios-justos-datasets/b3c3da5d-213d-41e7-8d74-f23fda0a3c30-revID-cce87978-1806-42d6-a1f7-6ce521a893c7-sepa_sabado.zip-repackaged.tar.zst) (primera vez visto: 28/12/2026, 07:46 a. m.)
+* domingo, 27/12/2026:
+  * f8e75128-515a-436e-bf8d-5c63a62f2005-revID-a9b57bbd-1ea9-4474-aba3-84c3aca2539e  [✅ descargar](https://f004.backblazeb2.com/file/precios-justos-datasets/f8e75128-515a-436e-bf8d-5c63a62f2005-revID-a9b57bbd-1ea9-4474-aba3-84c3aca2539e-sepa_domingo.zip-repackaged.tar.zst) (primera vez visto: 28/12/2026, 07:46 a. m.)
